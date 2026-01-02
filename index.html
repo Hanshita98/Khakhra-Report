@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Khakra Update</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Khakra Dashboard</h1>
+
+    <label>Date: <input type="date" id="date"></label>
+    <label>Sales (₹): <input type="number" id="sales"></label>
+    <label>Expenses (₹): <input type="number" id="expenses"></label>
+    <label>Oil Received (L): <input type="number" id="oil_in"></label>
+    <label>Oil Used (L): <input type="number" id="oil_out"></label>
+    <label>Marchu Received (kg): <input type="number" id="marchu_in"></label>
+    <label>Marchu Used (kg): <input type="number" id="marchu_out"></label>
+    <label>Mainda Received (kg): <input type="number" id="marchu_out"></label>
+    <label>Mainda Used (kg): <input type="number" id="marchu_out"></label>
+    <label>Manpower Hours: <input type="number" id="hours"></label>
+    <label>Machine Minutes: <input type="number" id="machine"></label>
+
+    <button onclick="saveData()">Save Entry</button>
+
+    <h2>Summary</h2>
+    <div id="summary"></div>
+
+    <h2>Auto Calculations</h2>
+    <div id="autoCalc"></div>
+
+    <h2>Charts</h2>
+    <canvas id="salesChart"></canvas>
+    <canvas id="stockChart"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
